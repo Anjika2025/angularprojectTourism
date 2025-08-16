@@ -1,0 +1,18 @@
+.container{
+    display: flex;
+    margin: 30px;
+}
+.s2-21{
+    text-align: center;
+    color:chartreuse;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.districts-page {
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8OvVnPk4TTzulYTZHBXFkqqCSGH0gyVkrdg&s'); /* change to your image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh; /* covers full height */
+  padding-top: 20px; /* spacing so heading isn't stuck to navbar */
+}
+

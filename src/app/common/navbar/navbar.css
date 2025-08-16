@@ -1,0 +1,38 @@
+.navbar{
+            background-color:cornsilk;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #006400;
+}
+/* Change font style for navbar links */
+.navbar-nav .nav-link {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; /* font family */
+    font-size: 18px; /* font size */
+    font-weight: bold; /* bold text */
+    color: #333; /* default color */
+    text-transform: uppercase; /* make all caps */
+    letter-spacing: 1px; /* space between letters */
+}
+
+/* Change color on hover */
+.navbar-nav .nav-link:hover {
+    color: #006400; /* dark green on hover */
+}
+
+
+  /* Push menu items to right */
+  .navbar-nav {
+    margin-left: auto; /* pushes to right */
+  }
+
+  /* Add spacing between menu items */
+  .navbar-nav .nav-item {
+    margin-left: 100px; /* space between items */
+  }
+
+  /* Optional: change hover color */
+  .navbar-nav .nav-link:hover {
+    color: #006400; /* dark green */
+  }
+

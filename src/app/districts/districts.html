@@ -1,0 +1,16 @@
+<div class="districts-page">
+<h2 class="s2-21">KERALA DISTRICTS</h2>   
+
+<div class="container">
+    <div class="row" >
+        @for(item of districts; track item.id){
+            <div class="col">
+                <app-card
+                [title]="item.title"
+                [description]="item.description"
+                [imgLink]="item.imgLink"></app-card>
+            </div>
+        }
+    </div>
+</div>
+</div>

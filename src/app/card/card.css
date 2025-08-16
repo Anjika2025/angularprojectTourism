@@ -1,0 +1,15 @@
+img{
+    height:10rem;
+}
+.card {
+  margin-bottom: 20px; /* space below each card */
+}
+.card-container > .card {
+  margin-bottom: 20px;
+}
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
